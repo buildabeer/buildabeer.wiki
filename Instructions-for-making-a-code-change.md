@@ -8,11 +8,11 @@ Choose a descriptive branch name. It should be lowercase and hyphen-separated, s
 
 Create a new branch with this name, starting from 'master'. I.e., run:
 
- <nowiki>git fetch upstream
+ `git fetch upstream
   git checkout develop
 
   git merge upstream/develop
-  git checkout -b your-branch-name</nowiki>
+  git checkout -b your-branch-name`
 
 Make commit(s) to your feature branch. Each commit should be self-contained and have a descriptive commit message that helps other developers understand why the changes were made.
 
