@@ -31,6 +31,7 @@ Check that the changes you've made are exactly what you want them to be, and tha
 To actually make the commit and push it to your GitHub fork, run:
 
   `git commit -a -m "{{YOUR COMMIT MESSAGE HERE}}"`
+
   `git push origin {{YOUR BRANCH NAME}}`
 
 If any of the tests fail, the push will be interrupted. If this happens, fix the issues that the tests tell you about and repeat the instructions above ('commit' and then 'push').
@@ -66,11 +67,17 @@ In addition, go to the Files Changed tab, and reply to each comment, choosing th
 Resolve any merge conflicts that arise. To resolve conflicts between 'new-branch-name' (in your fork) and 'develop' (in the BuildA.Beer repository), run:
 
   `git checkout new-branch-name`
+
   `git fetch upstream`
+
   `git merge upstream/develop`
+
   `...[fix the conflicts -- see https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line]...`
+
   `...[make sure the tests pass before committing]...`
+
   `git commit -a`
+
   `git push origin new-branch-name`
 
 Once you've finished addressing everything, and would like the reviewer to take another look, please write a top-level comment explicitly asking them to do so, and set them as the Assignee for the PR.
@@ -82,6 +89,7 @@ WARNING: Always make commits locally, and then push to GitHub.
 Tidy up! After the PR status has changed to "Merged", delete the feature branch from both your local clone and the GitHub repository:
 
   `git branch -D new-branch-name`
+
   `git push origin --delete new-branch-name`
 
 Celebrate. Congratulations, you have contributed to BuildA.Beer!
