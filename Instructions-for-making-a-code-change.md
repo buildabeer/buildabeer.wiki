@@ -10,6 +10,7 @@ Create a new branch with this name, starting from 'master'. I.e., run:
 
   `git fetch upstream
   git checkout develop
+
   git merge upstream/develop
   git checkout -b your-branch-name`
 
